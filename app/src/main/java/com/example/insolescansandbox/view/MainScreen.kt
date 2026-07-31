@@ -8,7 +8,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import com.example.insolescansandbox.view.camera.CameraScreen
+import com.example.insolescansandbox.view.arscanner.ArScannerScreen
+// import com.example.insolescansandbox.view.camera.CameraScreen
 // import com.example.insolescansandbox.view.counter.CounterScreen
 // import com.example.insolescansandbox.view.posts.PostsScreen
 // import com.example.insolescansandbox.view.todos.TodosScreen
@@ -39,7 +40,11 @@ fun MainScreen() {
 
             // =========================
             // cameraX
-            CameraScreen()
+            // CameraScreen()
+
+            // =========================
+            // ARCore - bare-minimum distance-to-anchor test
+            ArScannerScreen()
         }
     }
 }

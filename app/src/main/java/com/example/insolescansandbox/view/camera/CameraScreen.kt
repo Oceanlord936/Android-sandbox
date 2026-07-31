@@ -142,7 +142,7 @@ fun CameraScreen(
             val outputOptions = ImageCapture.OutputFileOptions.Builder(
                 context.contentResolver,
                 // here we determin where to save the photo -> EXTERNAL_CONTENT_URI
-                // means it will be public , phone gallery can see it , other file app as well 
+                // means it will be public , phone gallery can see it , other file app as well
                 MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
                 contentValues
             ).build()
